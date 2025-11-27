@@ -1,0 +1,29 @@
+# Entorno virtual
+.venv/
+env/
+
+# Configuración sensible
+.env
+
+# Archivos Python cache
+__pycache__/
+*.pyc
+
+# Archivos generados
+*.csv
+*.xls
+*.xlsx
+*.log
+
+# Carpetas propias del proyecto
+Log/
+Output_Data_csv/
+
+# Archivos de autenticación/token
+token_cache.bin
+
+# Notebooks
+*.ipynb
+
+# Sistema
+Thumbs.db
